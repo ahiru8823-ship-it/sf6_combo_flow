@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/app/codec.ts","./src/app/storage.ts","./src/app/types.ts","./src/components/flowcanvas.tsx","./src/components/inspector.tsx","./src/components/jsonbuilder.tsx","./src/components/palette.tsx","./src/components/edges/taggededge.tsx","./src/components/nodes/movenode.tsx","./src/components/nodes/notenode.tsx"],"version":"5.9.3"}
