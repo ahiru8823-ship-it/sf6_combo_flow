@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "character": {
+    "id": "ryu",
+    "name": "リュウ"
+  },
+  "moveGroups": [
+    {
+      "id": "normal",
+      "label": "通常技",
+      "shape": "normal",
+      "moves": [
+        {
+          "id": "立弱P",
+          "label": "立弱P"
+        },
+        {
+          "id": "屈弱P",
+          "label": "屈弱P"
+        },
+        {
+          "id": "立弱K",
+          "label": "立弱K"
+        },
+        {
+          "id": "屈弱K",
+          "label": "屈弱K"
+        },
+        {
+          "id": "立中P",
+          "label": "立中P"
+        },
+        {
+          "id": "屈中P",
+          "label": "屈中P"
+        },
+        {
+          "id": "立中K",
+          "label": "立中K"
+        },
+        {
+          "id": "屈中K",
+          "label": "屈中K"
+        },
+        {
+          "id": "立強P",
+          "label": "立強P"
+        },
+        {
+          "id": "屈強P",
+          "label": "屈強P"
+        },
+        {
+          "id": "立強K",
+          "label": "立強K"
+        },
+        {
+          "id": "屈強K",
+          "label": "屈強K"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "label": "特殊技",
+      "shape": "special",
+      "moves": [
+        {
+          "id": "6中P（中段）",
+          "label": "6中P（中段）"
+        },
+        {
+          "id": "6強P（大ゴス）",
+          "label": "6強P（大ゴス）"
+        },
+        {
+          "id": "4強P",
+          "label": "4強P"
+        },
+        {
+          "id": "6強K",
+          "label": "6強K"
+        },
+        {
+          "id": "中PTC",
+          "label": "中PTC"
+        },
+        {
+          "id": "強PTC",
+          "label": "強PTC"
+        }
+      ]
+    },
+    {
+      "id": "specialMove",
+      "label": "必殺技",
+      "shape": "specialMove",
+      "moves": [
+        {
+          "id": "弱波動拳",
+          "label": "弱波動拳"
+        },
+        {
+          "id": "中波動拳",
+          "label": "中波動拳"
+        },
+        {
+          "id": "強波動拳",
+          "label": "強波動拳"
+        },
+        {
+          "id": "OD波動拳",
+          "label": "OD波動拳"
+        },
+        {
+          "id": "電刃波動拳",
+          "label": "電刃波動拳"
+        },
+        {
+          "id": "OD電刃波動拳",
+          "label": "OD電刃波動拳"
+        },
+        {
+          "id": "弱昇龍拳",
+          "label": "弱昇龍拳"
+        },
+        {
+          "id": "中昇龍拳",
+          "label": "中昇龍拳"
+        },
+        {
+          "id": "強昇竜拳",
+          "label": "強昇竜拳"
+        },
+        {
+          "id": "OD昇竜拳",
+          "label": "OD昇竜拳"
+        },
+        {
+          "id": "弱足刀",
+          "label": "弱足刀"
+        },
+        {
+          "id": "中足刀",
+          "label": "中足刀"
+        },
+        {
+          "id": "強足刀",
+          "label": "強足刀"
+        },
+        {
+          "id": "OD足刀",
+          "label": "OD足刀"
+        },
+        {
+          "id": "弱波掌撃",
+          "label": "弱波掌撃"
+        },
+        {
+          "id": "中波掌撃",
+          "label": "中波掌撃"
+        },
+        {
+          "id": "強波掌撃",
+          "label": "強波掌撃"
+        },
+        {
+          "id": "OD波掌撃",
+          "label": "OD波掌撃"
+        },
+        {
+          "id": "電刃波掌撃",
+          "label": "電刃波掌撃"
+        },
+        {
+          "id": "OD電刃波掌撃",
+          "label": "OD電刃波掌撃"
+        },
+        {
+          "id": "弱竜巻",
+          "label": "弱竜巻"
+        },
+        {
+          "id": "中竜巻",
+          "label": "中竜巻"
+        },
+        {
+          "id": "強竜巻",
+          "label": "強竜巻"
+        },
+        {
+          "id": "OD竜巻",
+          "label": "OD竜巻"
+        },
+        {
+          "id": "空中竜巻",
+          "label": "空中竜巻"
+        }
+      ]
+    },
+    {
+      "id": "sa",
+      "label": "SA",
+      "shape": "sa",
+      "moves": [
+        {
+          "id": "SA1",
+          "label": "SA1"
+        },
+        {
+          "id": "SA2",
+          "label": "SA2"
+        },
+        {
+          "id": "SA3",
+          "label": "SA3"
+        }
+      ]
+    }
+  ],
+  "nodeTagDefs": [
+    {
+      "id": "DR",
+      "label": "DR"
+    },
+    {
+      "id": "OD",
+      "label": "OD"
+    },
+    {
+      "id": "OKI",
+      "label": "OKI"
+    },
+    {
+      "id": "CORNER_CARRY",
+      "label": "端運び"
+    },
+    {
+      "id": "SIDE_SWITCH",
+      "label": "入替"
+    },
+    {
+      "id": "SAFE",
+      "label": "安全"
+    },
+    {
+      "id": "ROUTE_KEY",
+      "label": "主力"
+    },
+    {
+      "id": "PRACTICE",
+      "label": "要練習"
+    },
+    {
+      "id": "UNVERIFIED",
+      "label": "未検証"
+    }
+  ],
+  "edgeTagDefs": [
+    {
+      "id": "HIT",
+      "label": "HIT",
+      "short": "H"
+    },
+    {
+      "id": "CH",
+      "label": "CH",
+      "short": "CH"
+    },
+    {
+      "id": "PC",
+      "label": "PC",
+      "short": "PC"
+    },
+    {
+      "id": "BLOCK",
+      "label": "BLOCK",
+      "short": "B"
+    },
+    {
+      "id": "BUF1",
+      "label": "BUF1",
+      "short": "X1"
+    },
+    {
+      "id": "BUF2",
+      "label": "BUF2",
+      "short": "X2"
+    },
+    {
+      "id": "BUF3",
+      "label": "BUF3",
+      "short": "X3"
+    }
+  ]
+}
